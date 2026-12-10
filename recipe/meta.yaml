@@ -1,5 +1,5 @@
 {% set name = "scikit-posthocs" %}
-{% set version = "0.17.1" %}
+{% set version = "0.19.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 8538c6ca5d895e416d9ded1b70c0d518c3c8c92238d46db9477df8104e82a2f4
+  sha256: 1958c551d08c2ab1127b2fafb98a576868be84351e13334ad69376c6cb9c7900
 
 build:
   number: 0
